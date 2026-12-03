@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RanaHamza | Cyber Security Enthusiast &amp; Creative Animator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .grid-bg {
+      background-image: radial-gradient(rgba(16, 185, 129, 0.14) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 dark:bg-slate-950/85 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2 font-extrabold text-xl tracking-tight">
+        <span class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center text-sm font-bold shadow-sm">RH</span>
+        <span>Rana<span class="text-brand-600 dark:text-brand-500">Hamza</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#journey" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">My Journey</a>
+        <a href="#qualifications" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Qualifications</a>
+        <a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Skills</a>
+        <a href="#experience" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Freelancing</a>
+        <a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <!-- Theme Toggle -->
+        <button id="themeToggle" aria-label="Toggle Dark Mode" class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors">
+          <svg id="sunIcon" class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+          </svg>
+          <svg id="moonIcon" class="w-5 h-5 block dark:hidden text-slate-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button id="menuBtn" aria-label="Open Menu" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-900">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-4 space-y-3 text-sm font-medium">
+      <a href="#journey" class="block py-1.5 hover:text-brand-600">My Journey</a>
+      <a href="#qualifications" class="block py-1.5 hover:text-brand-600">Qualifications</a>
+      <a href="#skills" class="block py-1.5 hover:text-brand-600">Skills</a>
+      <a href="#experience" class="block py-1.5 hover:text-brand-600">Freelancing &amp; Marketing</a>
+      <a href="#contact" class="block py-1.5 hover:text-brand-600">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="grid-bg border-b border-slate-200 dark:border-slate-800/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 dark:bg-brand-500/10 dark:text-brand-400 border border-brand-200 dark:border-brand-500/20 mb-6">
+        <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+        BS Cyber Security Undergraduate
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight max-w-3xl">
+        Hi, I'm <span class="text-brand-600 dark:text-brand-500">Rana Hamza</span> — Cyber Security Enthusiast &amp; Visual Storyteller.
+      </h1>
+
+      <p class="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
+        Pursuing a Bachelor of Science in Cyber Security while blending technical security foundations with 2D &amp; whiteboard animation, digital marketing, and freelance client work.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#journey" class="px-5 py-2.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-sm transition-colors">
+          Explore My Journey
+        </a>
+        <a href="#contact" class="px-5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-900 font-semibold text-sm transition-colors">
+          Get In Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Journey -->
+  <section id="journey" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-200 dark:border-slate-800/80">
+    <div class="grid md:grid-cols-3 gap-8 items-start">
+      <div>
+        <h2 class="text-2xl font-bold tracking-tight">My Journey</h2>
+        <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">From curiosity in digital systems to defending them and communicating ideas visually.</p>
+      </div>
+      <div class="md:col-span-2 space-y-4 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+        <p>
+          My interest in technology started with a strong curiosity about how digital systems work behind the scenes and how they can be protected against modern threats. That drive led me to enroll in <strong>BS Cyber Security</strong>, where I am building a solid academic foundation in network defense, operating systems, and information security principles.
+        </p>
+        <p>
+          Alongside my university studies, I developed a passion for creative communication and independent work. By mastering <strong>2D animation, whiteboard explainer videos, and Facebook marketing</strong>, I help explain complex topics simply and support brands online through freelancing.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Qualifications -->
+  <section id="qualifications" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-200 dark:border-slate-800/80">
+    <h2 class="text-2xl font-bold tracking-tight mb-8">Qualifications &amp; Education</h2>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+        <span class="text-xs font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">Currently Enrolled</span>
+        <h3 class="mt-2 text-lg font-bold">BS Cyber Security</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          Focusing on core computer science, networking fundamentals, system security, and defensive cybersecurity concepts.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+        <span class="text-xs font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">Continuous Learning</span>
+        <h3 class="mt-2 text-lg font-bold">Practical Labs &amp; Digital Media</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          Hands-on self-study in Linux environments, security awareness, visual storytelling, and online business growth.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-200 dark:border-slate-800/80">
+    <h2 class="text-2xl font-bold tracking-tight mb-2">Core Skills</h2>
+    <p class="text-sm text-slate-500 dark:text-slate-400 mb-8">A blend of cybersecurity enthusiasm, creative animation, and digital growth.</p>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+        <div class="w-9 h-9 rounded-lg bg-brand-50 dark:bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center font-bold mb-3">01</div>
+        <h3 class="font-bold text-base">Whiteboard Animation</h3>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">Engaging hand-drawn explainer videos designed to simplify educational and business concepts.</p>
+      </div>
+
+      <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+        <div class="w-9 h-9 rounded-lg bg-brand-50 dark:bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center font-bold mb-3">02</div>
+        <h3 class="font-bold text-base">2D Animation</h3>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">Clean motion graphics, character scenes, and visual storytelling for social media and presentations.</p>
+      </div>
+
+      <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+        <div class="w-9 h-9 rounded-lg bg-brand-50 dark:bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center font-bold mb-3">03</div>
+        <h3 class="font-bold text-base">Cyber Security Basics</h3>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">Understanding network safety, threat awareness, Linux command-line basics, and digital hygiene.</p>
+      </div>
+
+      <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+        <div class="w-9 h-9 rounded-lg bg-brand-50 dark:bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center font-bold mb-3">04</div>
+        <h3 class="font-bold text-base">Facebook Marketing</h3>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">Audience targeting, creative ad visuals, page growth, and campaign optimization for reach.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Freelancing & FB Marketing -->
+  <section id="experience" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-200 dark:border-slate-800/80">
+    <h2 class="text-2xl font-bold tracking-tight mb-8">Freelancing &amp; Digital Work</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+        <h3 class="text-lg font-bold">Freelance Animation Services</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          Delivering custom whiteboard and 2D animated videos from script breakdown to final HD export—helping educators, YouTubers, and businesses capture viewer attention.
+        </p>
+      </div>
+
+      <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+        <h3 class="text-lg font-bold">Social Media &amp; FB Marketing</h3>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          Combining eye-catching visual creatives with strategic Facebook marketing to boost engagement, generate leads, and build online visibility.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-5xl mx-auto px-4 sm:px-6 py-16">
+    <div class="p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div>
+        <h2 class="text-2xl font-bold tracking-tight">Contact Rana Hamza</h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
+          Feel free to reach out for academic feedback, cybersecurity discussions, or freelance animation projects.
+        </p>
+        <p class="mt-3 text-sm font-medium">
+          Email: <a href="mailto:rana433144@gmail.com" class="text-brand-600 dark:text-brand-400 underline">rana433144@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-3">
+        <a href="mailto:rana433144@gmail.com" class="px-5 py-2.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm transition-colors">
+          Send Email
+        </a>
+        <button id="copyEmailBtn" class="px-5 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 font-semibold text-sm transition-colors">
+          Copy Email
+        </button>
+      </div>
+    </div>
+    <p id="copyStatus" class="text-xs text-brand-600 dark:text-brand-400 font-medium mt-2 hidden text-right">Email copied to clipboard!</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-8 text-center text-xs text-slate-500 dark:text-slate-400">
+    &copy; <span id="year"></span> RanaHamza. Built with HTML, CSS &amp; JavaScript.
+  </footer>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Theme switcher
+    const html = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      html.classList.add('dark');
+    }
+    themeToggle.addEventListener('click', () => {
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Copy email button
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const copyStatus = document.getElementById('copyStatus');
+    copyEmailBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('rana433144@gmail.com').then(() => {
+        copyStatus.classList.remove('hidden');
+        setTimeout(() => copyStatus.classList.add('hidden'), 2500);
+      });
+    });
+  </script>
+</body>
+</html>
